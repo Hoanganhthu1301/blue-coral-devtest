@@ -42,17 +42,17 @@
   width: fit-content;
   margin-bottom: 20px;
   border: 0;
-  border-radius: 0;
-  padding: 0;
-  background: transparent;
-  box-shadow: none;
-  backdrop-filter: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 8px 24px rgba(45, 47, 51, 0.08);
+  backdrop-filter: blur(4px);
 }
 
 .heroLogo img {
   display: block;
-  width: 81px;
-  height: 28px;
+  width: 76px;
+  height: auto;
   object-fit: contain;
 }
 
@@ -254,11 +254,12 @@
   }
 
   .heroLogo {
-    margin-bottom: 18px;
+    margin-bottom: 14px;
+    padding: 7px 11px;
   }
 
   .heroLogo img {
-    width: 96px;
+    width: 81px;
     height: auto;
   }
 
@@ -356,7 +357,7 @@
   }
 
   .heroLogo img {
-    width: 82px;
+    width: 81px;
   }
 
   .copy h1 {
