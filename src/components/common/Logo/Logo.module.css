@@ -1,0 +1,26 @@
+.logo {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+.logo img {
+  display: block;
+  width: 114px;
+  height: auto;
+  object-fit: contain;
+}
+
+.small img {
+  width: 72px;
+}
+
+.hero img {
+  width: 64px;
+}
+
+@media (max-width: 720px) {
+  .default img {
+    width: 72px;
+  }
+}

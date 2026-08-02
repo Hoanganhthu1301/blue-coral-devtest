@@ -1,0 +1,19 @@
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #fbfbf7;
+  --color-panel: #f1f3e9;
+  --color-ink: #25262b;
+  --color-muted: #686d73;
+  --color-soft: #eef1e6;
+  --color-border: #e6e7dd;
+  --color-brand: #a7f52d;
+  --color-brand-strong: #95e821;
+  --color-black: #292b31;
+  --shadow-soft: 0 20px 60px rgba(31, 34, 40, 0.08);
+  --shadow-menu: 0 18px 48px rgba(20, 22, 28, 0.14);
+  --radius-small: 8px;
+  --radius-medium: 14px;
+  --radius-large: 20px;
+  --container: 1168px;
+  --font-main: "Inter", sans-serif;
+}
